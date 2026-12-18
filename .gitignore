@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Outputs and data: never commit real donor data
+givewise_results/
+example_results/
+results/
+*.csv
+!examples/*.csv
+salt*.txt

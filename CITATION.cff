@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "GiveWise Open: open, privacy-preserving donor-retention analytics for nonprofits"
+version: 0.1.0
+date-released: 2026-12-18
+license: MIT
+repository-code: "https://github.com/Reduanulhasan/givewise-open"
+authors:
+  - family-names: Hasan
+    given-names: Reduanul
+    orcid: "https://orcid.org/0009-0009-2002-9904"
+keywords:
+  - nonprofit
+  - fundraising
+  - donor retention
+  - responsible AI
+  - open source
