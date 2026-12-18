@@ -4,6 +4,7 @@ title: "GiveWise Open: open, privacy-preserving donor-retention analytics for no
 version: 0.1.0
 date-released: 2026-12-18
 license: MIT
+doi: 10.5281/zenodo.25369455
 repository-code: "https://github.com/Reduanulhasan/givewise-open"
 authors:
   - family-names: Hasan

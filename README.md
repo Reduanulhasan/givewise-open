@@ -1,5 +1,7 @@
 # GiveWise Open
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25369455.svg)](https://doi.org/10.5281/zenodo.25369455)
+
 **Open, privacy-preserving donor-retention analytics for small and mid-sized nonprofits.**
 
 GiveWise Open helps nonprofit staff see which donors may be about to stop giving, decide whom to reach first, and prepare thoughtful outreach, using only a simple export of past gifts. It is free, runs on a laptop, and never contacts donors itself.
@@ -95,7 +97,7 @@ Planned features are goals, not commitments, and depend on pilot findings.
 
 ## Citing
 
-If you use GiveWise Open in research or practice, please cite it using [CITATION.cff](CITATION.cff) (GitHub shows a "Cite this repository" button).
+If you use GiveWise Open in research or practice, please cite it as Hasan, R. (2026). *GiveWise Open* (v0.1.0). Zenodo. https://doi.org/10.5281/zenodo.25369455, or use [CITATION.cff](CITATION.cff) (GitHub shows a "Cite this repository" button).
 
 ## Contributing and feedback
 
